@@ -1,0 +1,19 @@
+{
+  "name": "libreoffice-converter-service",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LibreOffice document conversion service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-fileupload": "^1.5.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
